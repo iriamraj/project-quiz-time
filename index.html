@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" class="css" />
+    <script src="script.js" type="module"></script>
+  </head>
+  <body>
+    <section class="loading section">
+      <div class="logo-holder">
+        <img width="100%" src="images/logo.svg" alt="logo" />
+      </div>
+      <button class="start-quiz-button">Start Now >>></button>
+      <p>
+        Highest Score: <span class="working-ques">0</span>/<span
+          class="t-num-question"
+          >0</span
+        >
+      </p>
+    </section>
+
+    <section class="quiz-play-section hide-quiz-play-section">
+      <header class="quiz-play-header">
+        <img class="logo-header-quiz" src="images/logo.svg" alt="logo" />
+        <img class="sound-btn" src="images/sound.svg" alt="sound" />
+      </header>
+      <div class="remainingQuistion remaning">
+        <span class="working-question">2</span>/<span class="total-num-question"
+          >25</span
+        >
+      </div>
+      <div class="quis-temp-holder">
+        <div class="questionHolder">
+          <p class="question-show">question</p>
+        </div>
+      </div>
+      <div class="remainingTime remaning">00:<span>30</span></div>
+      <div class="answer-holder0">
+        <div class="answer-holder">
+          <div class="answer">&lt;<span class="answer-show">ans</span>&gt;</div>
+          <div class="answer">
+            &lt;<span class="answer-show">ans1</span>&gt;
+          </div>
+          <div class="answer">
+            &lt;<span class="answer-show">ans2</span>&gt;
+          </div>
+          <div class="answer">
+            &lt;<span class="answer-show">ans3</span>&gt;
+          </div>
+        </div>
+      </div>
+      <div class="next">Next ></div>
+      <p class="love">Made with ❤️ by Raj Mallick</p>
+    </section>
+
+    <section class="chart-section hide-chart-section">
+      <header class="chart-section-header">
+        <img class="logo-header-quiz" src="images/logo.svg" alt="logo" />
+        <p>Result</p>
+      </header>
+      <main>
+        <div class="bar-holder">
+          <div class="arrow-left-percent-success">
+            <img
+              class="arrow-left"
+              src="images/left-side-arrow.svg"
+              alt="arrow"
+            />
+            <p class="success-percent">30%</p>
+          </div>
+          <div class="bar-fail">
+            <div class="bar-success"></div>
+          </div>
+          <div class="arrow-right-percent-fail">
+            <img
+              class="arrow-right"
+              src="images/right-side-arrow.svg"
+              alt="arrow"
+            />
+            <p class="fail-percent">30%</p>
+          </div>
+        </div>
+        <h2 class="chart-motivation">
+          “Keep learning, you have a good score!”
+        </h2>
+        <div class="button-holder">
+          <button class="retry">&lt;&lt;&lt; Retry</button>
+        </div>
+      </main>
+      <footer class="chart-section-footer">
+        <p class="share-score">Share your score:</p>
+        <div class="social-media-pic">
+          <img src="images/linkedIn-icon.svg" alt="" />
+          <img src="images/twitter-icon.svg" alt="" />
+          <img src="images/instagram-icon.jpg" alt="" />
+        </div>
+        <p class="chart-footer-cradit">Made with ❤️ by Raj Mallick</p>
+      </footer>
+    </section>
+  </body>
+</html>
